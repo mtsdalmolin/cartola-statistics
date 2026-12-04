@@ -8,6 +8,9 @@
     "start": "next start",
     "lint": "next lint"
   },
+  "engines": {
+    "node": "26.x"
+  },
   "dependencies": {
     "@emotion/react": "^11.11.1",
     "@mantine/core": "^6.0.21",
